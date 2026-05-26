@@ -1,7 +1,7 @@
 # DataMind — Build Progress Tracker
 
 > **Project:** AI-Powered ETL & Document Intelligence Platform
-> **Target Job:** Python Software Developer @ Swak BPO Corp.
+> **Target Job:** Python Software Developer @ Swak BPO Corp. 
 > **Start Date:** ___________
 > **Live URL:** *(add Streamlit Cloud URL when deployed)*
 > **GitHub Repo:** *(add URL when created)*
